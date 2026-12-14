@@ -1,0 +1,15 @@
+Noto Sans KR (Hangul glyphs merged into this patch's font files)
+================================================================
+
+Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.
+
+SIL Open Font License 1.1: https://openfontlicense.org
+(license URL recorded in the font: http://scripts.sil.org/OFL)
+
+Source file: NotoSansKR-VF.ttf (Version 2.04), instanced at wght 400 and 700, subset to Hangul and related punctuation,
+and merged into AGENCYB, Bordonaro-Spur_Regular, NotoSans-VariableFont_wdth_wght, Lato-Bold and Lato-Regular (.ufont).
+The merged fonts keep the original font names; the Reserved Font Name 'Source' is not used for any file in this patch.
