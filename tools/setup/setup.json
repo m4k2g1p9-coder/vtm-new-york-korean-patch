@@ -1,0 +1,56 @@
+{
+    "title":  "VtM: Coteries of New York 한글패치",
+    "games":  [
+                  {
+                      "name":  "VtM: Coteries of New York 한글패치",
+                      "detect":  [
+                                     "VtM Coteries of New York.exe"
+                                 ],
+                      "steamDirs":  [
+                                        "Vampire The Masquerade - Coteries of New York"
+                                    ],
+                      "process":  [
+                                      "VtM Coteries of New York"
+                                  ],
+                      "actions":  [
+                                      {
+                                          "id":  "install",
+                                          "label":  "설치",
+                                          "run":  "patch.ps1",
+                                          "args":  [
+                                                       "-Mode",
+                                                       "Install",
+                                                       "-GameDir",
+                                                       "{dir}"
+                                                   ],
+                                          "done":  "설치를 마쳤습니다. 원본 파일은 게임 폴더의 _ko_patch_backup 에 보관했습니다."
+                                      },
+                                      {
+                                          "id":  "restore",
+                                          "label":  "원상복구",
+                                          "run":  "patch.ps1",
+                                          "args":  [
+                                                       "-Mode",
+                                                       "Restore",
+                                                       "-GameDir",
+                                                       "{dir}"
+                                                   ],
+                                          "confirm":  "한글패치를 지우고 원본으로 되돌릴까요?",
+                                          "done":  "원본으로 되돌렸습니다."
+                                      },
+                                      {
+                                          "id":  "check",
+                                          "label":  "상태 확인",
+                                          "run":  "patch.ps1",
+                                          "args":  [
+                                                       "-Mode",
+                                                       "Check",
+                                                       "-GameDir",
+                                                       "{dir}"
+                                                   ],
+                                          "done":  "상태 확인을 마쳤습니다. 아래 기록을 보세요."
+                                      }
+                                  ]
+                  }
+              ]
+}
